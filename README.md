@@ -10,6 +10,6 @@ Dream Dive est un roguelite d'action en pixel art. On explore un rêve qui chang
 2. Extrais-le dans un dossier à toi, mais pas dans Program Files, puis double-clique sur `DreamDive.exe`. Il n'y a rien à installer.
 3. Si Windows affiche « Windows a protégé votre ordinateur », clique sur « Informations complémentaires », puis sur « Exécuter quand même ». Le jeu n'est pas signé, c'est normal pour un jeu en test.
 
-Il faut Windows 10 ou 11, en 64 bits. On joue au clavier ou à la manette.
+Il faut Windows 10 ou 11, en 64 bits. On joue au clavier ou à la manette, en français ou en anglais.
 
-Quand une nouvelle version sort, le jeu propose au lancement de se mettre à jour tout seul. Tes sauvegardes sont conservées.
+Quand une nouvelle version sort, le jeu propose au lancement de se mettre à jour tout seul. Tes sauvegardes sont conservées. Si tu as la v0.5 ou une version plus ancienne, télécharge la dernière à la main une fois : ensuite, le jeu te préviendra.
